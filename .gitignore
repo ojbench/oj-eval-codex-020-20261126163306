@@ -1,0 +1,8 @@
+CMakeFiles/
+CMakeCache.txt
+code
+test
+*.so
+.env
+.acmoj_token
+__pycache__/

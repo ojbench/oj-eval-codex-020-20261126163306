@@ -1,6 +1,7 @@
 .PHONY: all clean
 CC = gcc
-CFLAGS = -O2 -std=c11 -Wall -Wextra
+# The supplied driver passes integer return codes to PTR_ERR(const void *).
+CFLAGS = -O2 -std=c11 -Wall -Wextra -Wno-error=int-conversion
 all: code
 
 code: main.c buddy.c buddy.h utils.h
